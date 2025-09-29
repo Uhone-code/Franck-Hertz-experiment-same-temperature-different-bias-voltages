@@ -64,9 +64,10 @@ else:
     print("Finished reading all files. Now displaying plot...")
     plt.xlabel("Accelerating Voltage (V)")
     plt.ylabel("Collector Current (mA)")
-    plt.title(f"Franck-Hertz: Collector Current vs Acc. Voltage at {TARGET_TEMP}°C (Smoothed)")
+    plt.title(f"Franck-Hertz: Collector Current vs Acc. Voltage at {TARGET_TEMP}°C")
     plt.legend()
     plt.grid(True)
     plt.tight_layout()
     plt.show()
+
 
